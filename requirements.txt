@@ -1,0 +1,9 @@
+duckdb
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+scipy
+matplotlib
+seaborn
